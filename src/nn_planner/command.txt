@@ -1,0 +1,13 @@
+# Run the gazebo
+ros2 launch nn_planner sitl.launch.py world:=forest1
+
+
+# mavros and sensor reader
+ros2 launch nn_planner mavros_only.launch.py
+
+
+# lunch the movement for the drone
+ros2 launch nn_planner mission.launch.py
+
+# lunch the vision and monitor the frame
+ros2 launch nn_planner camera_vfh.launch.py

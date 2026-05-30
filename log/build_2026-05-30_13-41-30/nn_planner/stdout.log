@@ -1,0 +1,95 @@
+running egg_info
+creating ../../build/nn_planner/nn_planner.egg-info
+writing ../../build/nn_planner/nn_planner.egg-info/PKG-INFO
+writing dependency_links to ../../build/nn_planner/nn_planner.egg-info/dependency_links.txt
+writing entry points to ../../build/nn_planner/nn_planner.egg-info/entry_points.txt
+writing requirements to ../../build/nn_planner/nn_planner.egg-info/requires.txt
+writing top-level names to ../../build/nn_planner/nn_planner.egg-info/top_level.txt
+writing manifest file '../../build/nn_planner/nn_planner.egg-info/SOURCES.txt'
+reading manifest file '../../build/nn_planner/nn_planner.egg-info/SOURCES.txt'
+writing manifest file '../../build/nn_planner/nn_planner.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner
+copying nn_planner/octomap_node.py -> /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner
+copying nn_planner/mavros_tf_broadcaster_node.py -> /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner
+copying nn_planner/vfh_realsense.py -> /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner
+copying nn_planner/px4_sensor_reader.py -> /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner
+copying nn_planner/grid_map_node.py -> /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner
+copying nn_planner/gz_depth_viewer_node.py -> /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner
+copying nn_planner/control_command.py -> /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner
+copying nn_planner/__init__.py -> /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner
+copying nn_planner/motor_test.py -> /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner
+copying nn_planner/gz_depth_bridge_node.py -> /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner
+copying nn_planner/depth_to_pointcloud_node.py -> /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner
+copying nn_planner/takeoff_land_test.py -> /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner
+copying nn_planner/realsense_d455_node.py -> /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner
+copying nn_planner/dstar_planner_node.py -> /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner
+copying nn_planner/ab_mission_node.py -> /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner
+running install
+running install_lib
+creating /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner
+copying /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner/octomap_node.py -> /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner
+copying /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner/mavros_tf_broadcaster_node.py -> /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner
+copying /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner/vfh_realsense.py -> /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner
+copying /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner/px4_sensor_reader.py -> /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner
+copying /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner/grid_map_node.py -> /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner
+copying /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner/gz_depth_viewer_node.py -> /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner
+copying /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner/control_command.py -> /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner
+copying /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner/__init__.py -> /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner
+copying /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner/motor_test.py -> /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner
+copying /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner/gz_depth_bridge_node.py -> /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner
+copying /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner/depth_to_pointcloud_node.py -> /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner
+copying /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner/takeoff_land_test.py -> /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner
+copying /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner/realsense_d455_node.py -> /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner
+copying /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner/dstar_planner_node.py -> /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner
+copying /home/michael/nn_planner_testing/build/nn_planner/build/lib/nn_planner/ab_mission_node.py -> /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner
+byte-compiling /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner/octomap_node.py to octomap_node.cpython-312.pyc
+byte-compiling /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner/mavros_tf_broadcaster_node.py to mavros_tf_broadcaster_node.cpython-312.pyc
+byte-compiling /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner/vfh_realsense.py to vfh_realsense.cpython-312.pyc
+byte-compiling /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner/px4_sensor_reader.py to px4_sensor_reader.cpython-312.pyc
+byte-compiling /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner/grid_map_node.py to grid_map_node.cpython-312.pyc
+byte-compiling /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner/gz_depth_viewer_node.py to gz_depth_viewer_node.cpython-312.pyc
+byte-compiling /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner/control_command.py to control_command.cpython-312.pyc
+byte-compiling /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner/motor_test.py to motor_test.cpython-312.pyc
+byte-compiling /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner/gz_depth_bridge_node.py to gz_depth_bridge_node.cpython-312.pyc
+byte-compiling /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner/depth_to_pointcloud_node.py to depth_to_pointcloud_node.cpython-312.pyc
+byte-compiling /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner/takeoff_land_test.py to takeoff_land_test.cpython-312.pyc
+byte-compiling /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner/realsense_d455_node.py to realsense_d455_node.cpython-312.pyc
+byte-compiling /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner/dstar_planner_node.py to dstar_planner_node.cpython-312.pyc
+byte-compiling /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner/ab_mission_node.py to ab_mission_node.cpython-312.pyc
+running install_data
+creating /home/michael/nn_planner_testing/install/nn_planner/share/ament_index/resource_index/packages
+copying resource/nn_planner -> /home/michael/nn_planner_testing/install/nn_planner/share/ament_index/resource_index/packages
+copying package.xml -> /home/michael/nn_planner_testing/install/nn_planner/share/nn_planner
+creating /home/michael/nn_planner_testing/install/nn_planner/share/nn_planner/launch
+copying launch/sitl.launch.py -> /home/michael/nn_planner_testing/install/nn_planner/share/nn_planner/launch
+copying launch/mavros_only.launch.py -> /home/michael/nn_planner_testing/install/nn_planner/share/nn_planner/launch
+copying launch/camera_vfh.launch.py -> /home/michael/nn_planner_testing/install/nn_planner/share/nn_planner/launch
+copying launch/mission.launch.py -> /home/michael/nn_planner_testing/install/nn_planner/share/nn_planner/launch
+copying launch/octomap.launch.py -> /home/michael/nn_planner_testing/install/nn_planner/share/nn_planner/launch
+copying launch/octomap_nav.launch.py -> /home/michael/nn_planner_testing/install/nn_planner/share/nn_planner/launch
+copying launch/px4_pluginlists.yaml -> /home/michael/nn_planner_testing/install/nn_planner/share/nn_planner/launch
+creating /home/michael/nn_planner_testing/install/nn_planner/share/nn_planner/config
+copying config/drone_octomap.rviz -> /home/michael/nn_planner_testing/install/nn_planner/share/nn_planner/config
+creating /home/michael/nn_planner_testing/install/nn_planner/share/nn_planner/rviz
+copying rviz/octomap_nav.rviz -> /home/michael/nn_planner_testing/install/nn_planner/share/nn_planner/rviz
+running install_egg_info
+Copying ../../build/nn_planner/nn_planner.egg-info to /home/michael/nn_planner_testing/install/nn_planner/lib/python3.12/site-packages/nn_planner-0.0.0-py3.12.egg-info
+running install_scripts
+Installing ab_mission_node script to /home/michael/nn_planner_testing/install/nn_planner/lib/nn_planner
+Installing control_command script to /home/michael/nn_planner_testing/install/nn_planner/lib/nn_planner
+Installing depth_to_pointcloud_node script to /home/michael/nn_planner_testing/install/nn_planner/lib/nn_planner
+Installing dstar_planner_node script to /home/michael/nn_planner_testing/install/nn_planner/lib/nn_planner
+Installing grid_map_node script to /home/michael/nn_planner_testing/install/nn_planner/lib/nn_planner
+Installing gz_depth_bridge_node script to /home/michael/nn_planner_testing/install/nn_planner/lib/nn_planner
+Installing gz_depth_viewer_node script to /home/michael/nn_planner_testing/install/nn_planner/lib/nn_planner
+Installing mavros_tf_broadcaster_node script to /home/michael/nn_planner_testing/install/nn_planner/lib/nn_planner
+Installing motor_test script to /home/michael/nn_planner_testing/install/nn_planner/lib/nn_planner
+Installing octomap_node script to /home/michael/nn_planner_testing/install/nn_planner/lib/nn_planner
+Installing px4_sensor_reader script to /home/michael/nn_planner_testing/install/nn_planner/lib/nn_planner
+Installing realsense_d455_node script to /home/michael/nn_planner_testing/install/nn_planner/lib/nn_planner
+Installing takeoff_land_test script to /home/michael/nn_planner_testing/install/nn_planner/lib/nn_planner
+Installing vfh_obstacle_avoidance_node script to /home/michael/nn_planner_testing/install/nn_planner/lib/nn_planner
+writing list of installed files to '/home/michael/nn_planner_testing/build/nn_planner/install.log'
